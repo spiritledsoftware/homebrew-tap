@@ -5,21 +5,21 @@ class Bottomless < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/spiritledsoftware/bottomless/releases/download/v0.1.1/bottomless-v0.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "0ae628f84960c055f108efdd008af73f478b4fcdf21cd9f1992d0190a9222670"
+      url "https://github.com/spiritledsoftware/bottomless/releases/download/v0.2.0/bottomless-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "f1d6e10b082d116a9f8674f74eca8348532637b39325f5cd6ef635d5e3341ce2"
     else
-      url "https://github.com/spiritledsoftware/bottomless/releases/download/v0.1.1/bottomless-v0.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "729c675f5b1727f927d317fdd8208899a463c56dd85416b2a90a3dba57a9ee9f"
+      url "https://github.com/spiritledsoftware/bottomless/releases/download/v0.2.0/bottomless-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "b1b7d198a7033b467c4deb74346e599c426ec1300754b4c7391314572b918778"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/spiritledsoftware/bottomless/releases/download/v0.1.1/bottomless-v0.1.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "6bf1d89b5ca89236c2e62cd1d53767ad0877b781074779430abe042ac8b46278"
+      url "https://github.com/spiritledsoftware/bottomless/releases/download/v0.2.0/bottomless-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "4f3670d10e86c13ee1d68b26edc00f0c6153b308b89c36e21167bf28079f8e61"
     else
-      url "https://github.com/spiritledsoftware/bottomless/releases/download/v0.1.1/bottomless-v0.1.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "005a1af37034d52a5e98e20de8900e27c67abef756cbd6af5339dd5c9efdd8af"
+      url "https://github.com/spiritledsoftware/bottomless/releases/download/v0.2.0/bottomless-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c59d6dc889102c02d3ab6836f216d17aab50b724605f62eb904a46ebf0e5cfb3"
     end
   end
 
