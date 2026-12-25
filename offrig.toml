@@ -1,0 +1,13 @@
+# offrig Environment for Spirit-Led Software Homebrew tap.
+# Personal Rig selection and local overrides belong in gitignored `offrig.local.toml`.
+
+[deps]
+enabled = false
+
+[resources]
+cpu = 2
+memory_mib = 4096
+disk_mib = 10240
+
+[run.env]
+CI = "1"
