@@ -5,21 +5,21 @@ class T3pane < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/spiritledsoftware/t3pane/releases/download/v0.5.1/t3pane-darwin-arm64.tar.gz"
-      sha256 "dda05b25019790376683e6df0d90a7df4064cf056bd94aad72501734c145a6e2"
+      url "https://github.com/spiritledsoftware/t3pane/releases/download/v0.5.2/t3pane-darwin-arm64.tar.gz"
+      sha256 "986f83b36572eba7ed23f50592a9a2f84091da2b7d8ff27685340412bdd955d0"
     else
-      url "https://github.com/spiritledsoftware/t3pane/releases/download/v0.5.1/t3pane-darwin-x64.tar.gz"
-      sha256 "6246cf55caee9b357bb565c0626850883effbee0f2c37116e1feb99e536f6eb9"
+      url "https://github.com/spiritledsoftware/t3pane/releases/download/v0.5.2/t3pane-darwin-x64.tar.gz"
+      sha256 "21ae198f6441fa47c101faf159967499dffd96f30c8489a6018518a8a7e74c64"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/spiritledsoftware/t3pane/releases/download/v0.5.1/t3pane-linux-arm64.tar.gz"
-      sha256 "83240ff038f380a5cb717e07f521c8c4a2d6b9fb7b716e1c59570cf10cb68c61"
+      url "https://github.com/spiritledsoftware/t3pane/releases/download/v0.5.2/t3pane-linux-arm64.tar.gz"
+      sha256 "1037bc6c6e7e15633adee91ee628dc1780227db35a04607c0558d27a07a353af"
     else
-      url "https://github.com/spiritledsoftware/t3pane/releases/download/v0.5.1/t3pane-linux-x64.tar.gz"
-      sha256 "8aadf236f50c8a7fa5bafac21164c5c555c1a152d90e2be8d42548f5d32e6030"
+      url "https://github.com/spiritledsoftware/t3pane/releases/download/v0.5.2/t3pane-linux-x64.tar.gz"
+      sha256 "706280f57b9857908ad5ced9baae5567c272b5b491b0c94f10dc09c76d5c1fbb"
     end
   end
 
