@@ -5,21 +5,21 @@ class Lspctl < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/spiritledsoftware/lspctl/releases/download/v0.1.5/lspctl-v0.1.5-aarch64-apple-darwin.tar.gz"
-      sha256 "1b5cc0ef7c6a6c147064ed1191d01c0358dd744ba77be2312b0c65b867aca434"
+      url "https://github.com/spiritledsoftware/lspctl/releases/download/v0.1.6/lspctl-v0.1.6-aarch64-apple-darwin.tar.gz"
+      sha256 "cfc8175d56ea882dd660456ea923ff70b19e2603831771fbdda6ac7d17219d70"
     else
-      url "https://github.com/spiritledsoftware/lspctl/releases/download/v0.1.5/lspctl-v0.1.5-x86_64-apple-darwin.tar.gz"
-      sha256 "5e7c9745c7f95b37bae9970641b78cbea29e9e8badc3057b82ecd47e5130c7d1"
+      url "https://github.com/spiritledsoftware/lspctl/releases/download/v0.1.6/lspctl-v0.1.6-x86_64-apple-darwin.tar.gz"
+      sha256 "025344ad1164b0f9b3b5727d2b48efb5abecf3bb5ebf857755930462bcf6d9e8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/spiritledsoftware/lspctl/releases/download/v0.1.5/lspctl-v0.1.5-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7f683616993f7313480ebd342152b32a7f6819ed811c186b1124ee63fa642bec"
+      url "https://github.com/spiritledsoftware/lspctl/releases/download/v0.1.6/lspctl-v0.1.6-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bdb7b472f55b06c7da231915d79cf3fffcd1ab93165cc9b546a84fa80be8722a"
     else
-      url "https://github.com/spiritledsoftware/lspctl/releases/download/v0.1.5/lspctl-v0.1.5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8c4349f10f9b9d6fdab1b86a25d54c596eae0866f22695a7e8c1c90fc5d35c72"
+      url "https://github.com/spiritledsoftware/lspctl/releases/download/v0.1.6/lspctl-v0.1.6-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9b15b0fc5d987b7f24cef3bdbaa8663b149de1d9ce16903882ae06ca3f5484f3"
     end
   end
 
@@ -28,6 +28,6 @@ class Lspctl < Formula
   end
 
   test do
-    assert_match '"version":"0.1.5"', shell_output("#{bin}/lspctl version")
+    assert_match '"version":"0.1.6"', shell_output("#{bin}/lspctl version")
   end
 end
