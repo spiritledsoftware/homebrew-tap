@@ -6,19 +6,19 @@ class Aorta < Formula
   on_macos do
     depends_on arch: :arm64
 
-    url "https://github.com/spiritledsoftware/aorta/releases/download/v0.1.0/aorta-v0.1.0-aarch64-apple-darwin.tar.gz"
-    sha256 "2a9026e4dad52cd1ce05fea99cb40846bcf5b3a01f738a44e9b11864ec85f81d"
+    url "https://github.com/spiritledsoftware/aorta/releases/download/v0.2.0/aorta-v0.2.0-aarch64-apple-darwin.tar.gz"
+    sha256 "23ee927d7faf02b7d99e711e095cde889f12bfeb8c5fcdbb3001b283a4b47241"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/spiritledsoftware/aorta/releases/download/v0.1.0/aorta-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "83a4777aa3c2cbbda5e9de052128fa15240078486ffcfd320448ba969273413e"
+      url "https://github.com/spiritledsoftware/aorta/releases/download/v0.2.0/aorta-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c83cfaf3d74949ad53fa1cd0f58b33ab8c4380247f29a2b553732b7b092f62d2"
     end
 
     on_intel do
-      url "https://github.com/spiritledsoftware/aorta/releases/download/v0.1.0/aorta-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "03fe38ef0982e58a1493842051815b7d5e43865507b932d73277bf635902fc9b"
+      url "https://github.com/spiritledsoftware/aorta/releases/download/v0.2.0/aorta-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5816a9614b1f28723a4c18a5f0a8bf191b9c454642cf933dda707e3cc3817ca2"
     end
   end
 
