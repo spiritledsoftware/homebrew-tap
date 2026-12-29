@@ -5,21 +5,21 @@ class Offrig < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/spiritledsoftware/offrig/releases/download/v0.12.0/offrig-v0.12.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d766ed53df9079bc0367be195d87f366fbaf52dcf20f6b1c605a859d10d58dc4"
+      url "https://github.com/spiritledsoftware/offrig/releases/download/v0.13.0/offrig-v0.13.0-aarch64-apple-darwin.tar.gz"
+      sha256 "99da5ddf5559e323a26d8652b9c2b440ebab3207e15f9224db3c4d4cf7c7b15f"
     else
-      url "https://github.com/spiritledsoftware/offrig/releases/download/v0.12.0/offrig-v0.12.0-x86_64-apple-darwin.tar.gz"
-      sha256 "fc38123a4aefc2f0044be6271ac26c235476dc00ed695e024f2ebf8846762ce5"
+      url "https://github.com/spiritledsoftware/offrig/releases/download/v0.13.0/offrig-v0.13.0-x86_64-apple-darwin.tar.gz"
+      sha256 "09db0c63f85721bb66f12d3cb319caa3cbb61955a0d298817b584bf88c44313c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/spiritledsoftware/offrig/releases/download/v0.12.0/offrig-v0.12.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "fed3df8c21e86bb9368f5dd8c28f50fc30e720ef65613d26bf4117feb1cc6afb"
+      url "https://github.com/spiritledsoftware/offrig/releases/download/v0.13.0/offrig-v0.13.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "0e282bc2f8eaf2ccd211a4b20d77cefd72d9a7eb70f6c8563a2de09b3ef56471"
     else
-      url "https://github.com/spiritledsoftware/offrig/releases/download/v0.12.0/offrig-v0.12.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "3169bab46f912349e4c4d1ea9b581146ab921d28f6173cc3cb94b77aa1e4c8ec"
+      url "https://github.com/spiritledsoftware/offrig/releases/download/v0.13.0/offrig-v0.13.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "cb65880d3353bf8ffd594a5b2616355f0692ba344b6c5fe2753f94873bdcb82d"
     end
   end
 
