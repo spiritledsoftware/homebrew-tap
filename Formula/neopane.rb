@@ -5,21 +5,21 @@ class Neopane < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/spiritledsoftware/neopane/releases/download/v0.3.1/neopane-aarch64-apple-darwin.tar.gz"
-      sha256 "aeb03d643bd5cf5c532f5b70fa4744f464497a93d33c111f910c67e80e157cda"
+      url "https://github.com/spiritledsoftware/neopane/releases/download/v0.3.2/neopane-aarch64-apple-darwin.tar.gz"
+      sha256 "78b24eaf919fb03be9920e5730682c28879b77cccb2e98a36027169a73502130"
     else
-      url "https://github.com/spiritledsoftware/neopane/releases/download/v0.3.1/neopane-x86_64-apple-darwin.tar.gz"
-      sha256 "0b8cfe5934a652ed688a54cfe87acc48376f3c534588c3c210c14dcd113ee49a"
+      url "https://github.com/spiritledsoftware/neopane/releases/download/v0.3.2/neopane-x86_64-apple-darwin.tar.gz"
+      sha256 "a4b1b062864cec9cd0362939f538497f78d8c93fa7b668ebab31813c33ea792d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/spiritledsoftware/neopane/releases/download/v0.3.1/neopane-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "af775f4df671698f9f8b402f6f806efeeae843719f2ec5b0cd7724c31a6a4a9c"
+      url "https://github.com/spiritledsoftware/neopane/releases/download/v0.3.2/neopane-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "bdc109285bf5cdaae86e4a4eeab9463230665aa3da488247bd45ac20a71f85b8"
     else
-      url "https://github.com/spiritledsoftware/neopane/releases/download/v0.3.1/neopane-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "af1aca9540a29cfa08aeae6b2e085fc0494a92ae0b655b5d26b75de32416712d"
+      url "https://github.com/spiritledsoftware/neopane/releases/download/v0.3.2/neopane-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a03e08c99131ece56b81585ed6da39db65178d36f89f7a8716be3d2e83e766b8"
     end
   end
 
